@@ -1,8 +1,7 @@
 {
     "os_system": "windows",
     "local_only": false,
-    "gemini_api_key": "AQ.Ab8RN6JDkIgenGdQv3jB7EcXyQhn32Z6O2a95USLI6HMReZHqQ",
-    "tripo_api_key": "tsk_ay9EG_qfkf42281JtpjuJFpFyxsLb44YAqxSEd0pysY",
+    "gemini_api_key": "",
     "hud_style": "face",
     "providers": {
         "creds": {
@@ -49,5 +48,5 @@
         "coding": "",
         "ultron_voice": "deep_vocal"
     },
-    "assistant_name": "ULTRON"
+    "assistant_name": "DOOM"
 }
